@@ -1,20 +1,20 @@
 {
-  "name": "wemake_python_styleguide",
-  "package": "wemake-python-styleguide",
-  "version": "1.0.0",
-  "title": "مكتبة wemake_python_styleguide — مكتبة wemake_python_styleguide للغة APL للغة APL",
-  "description": "مكتبة wemake_python_styleguide للغة APL. كلمات عربية للغة APL تلف حزمة wemake_python_styleguide.",
-  "entry": "wemake_python_styleguide_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wemake-python-styleguide"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wemake_python_styleguide"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wemake_python_styleguide"
+ "name": "wemake_python_styleguide",
+ "package": "wemake-python-styleguide",
+ "version": "1.0.0",
+ "title": "مكتبة wemake_python_styleguide للغة APL",
+ "description": "مكتبة wemake_python_styleguide للغة APL. كلمات عربية للغة APL تلف حزمة wemake_python_styleguide.",
+ "entry": "wemake_python_styleguide_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wemake-python-styleguide"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wemake_python_styleguide"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wemake_python_styleguide"
 }
